@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there! 👋 I'm Iryna Paskevych!
 
-<!--
-**ipaskevych/ipaskevych** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 About Me
+I am a motivated **Junior Fullstack Developer** graduating from **GoIT Academy**. 
+I love building clean, responsive, and user-friendly web applications. 
+Currently focusing on mastering modern frontend and backend technologies.
 
-Here are some ideas to get you started:
+* 🎓 Education: GoIT Academy (Fullstack Developer Program)
+* 💼 Looking for: Junior Frontend / Fullstack Developer opportunities
+* 🌱 Currently learning: Advanced React and Node.js deep dive
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+* Frontend: HTML5, CSS3, SASS/SCSS, JavaScript (ES6+), React, Redux, Vite
+* Backend: Node.js, Express
+* Tools & Workflow: Git, GitHub, VS Code, Agile/Scrum
+
+---
+
+### 📫 Connect with me
+* 💼 LinkedIn: [https://www.linkedin.com/in/iryna-paskevych]
+* 📧 Email: i.paskevich33@gmail.com 
