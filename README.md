@@ -19,5 +19,5 @@ Currently focusing on mastering modern frontend and backend technologies.
 ---
 
 ### 📫 Connect with me
-* 💼 LinkedIn: [https://www.linkedin.com/in/iryna-paskevych]
+* 💼 LinkedIn: https://www.linkedin.com/in/iryna-paskevych
 * 📧 Email: i.paskevich33@gmail.com 
